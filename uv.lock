@@ -816,7 +816,7 @@ dev = [
     { name = "mock", specifier = "==5.2.0" },
     { name = "mypy", marker = "implementation_name == 'cpython'", specifier = "==2.4.1" },
     { name = "pyramid", specifier = "==2.1.0" },
-    { name = "pyramid-tm", specifier = "==2.6" },
+    { name = "pyramid-tm", specifier = "==2.7" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "python-slugify", specifier = "==9.2.0" },
@@ -832,15 +832,15 @@ release = [{ name = "tbump", specifier = "==6.11.0" }]
 
 [[package]]
 name = "pyramid-tm"
-version = "2.6"
+version = "2.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyramid" },
     { name = "transaction" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/b3/d6db704d25fc7b03d96a753fcc7e63f4ea2f93aedeb7c072472744d33267/pyramid_tm-2.6.tar.gz", hash = "sha256:8148d2191285280c9a0c23e6df1018b3514b4cef02115b872dd0350a4d78709c", size = 40028, upload-time = "2024-11-14T07:30:54.256Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a0/54/f2ef3731c14d94b2482dbc4a3cf54c434138fc44801a159d97ca5804934e/pyramid_tm-2.7.tar.gz", hash = "sha256:b1fa1603885f056fba28b21060f639c16a7f932a4a005a3443b6419f423b0479", size = 40779, upload-time = "2026-11-22T03:33:09.827Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/68/78/77ac3fbfb73339bd09f4c33a6d79947ad58c5d4d8062fbdbc2be1ddcac57/pyramid_tm-2.6-py3-none-any.whl", hash = "sha256:665a4ee1d6f41f0c7ffa5e54d9b01d70cd3e8e5bd76277529acbdd6b6bd6fe9e", size = 10792, upload-time = "2024-11-14T07:30:52.428Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/bf/074702ed0b31558c5bddff509702efc1efe58610687c768ff26c0f9de3ea/pyramid_tm-2.7-py3-none-any.whl", hash = "sha256:c96e61d9f35b94376ecdbacc42611b0cb31786d2401c0e9d22d23d9f494402d1", size = 10896, upload-time = "2026-11-22T03:33:08.58Z" },
 ]
 
 [[package]]
