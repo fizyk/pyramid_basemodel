@@ -60,7 +60,7 @@ dev = [
     "mock==5.2.0",
     "mypy==2.4.1; implementation_name=='cpython'",
     "pyramid==2.1.0",
-    "pyramid-tm==2.6",
+    "pyramid-tm==2.7",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "python-slugify==9.2.0",
