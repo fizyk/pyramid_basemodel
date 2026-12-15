@@ -63,7 +63,7 @@ dev = [
     "pyramid-tm==2.7",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "python-slugify==9.2.0",
+    "python-slugify==9.2.1",
     "requests==2.34.2",
     "requests-mock==1.12.1",
     "sqlalchemy==2.1.10",
